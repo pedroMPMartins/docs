@@ -15,6 +15,9 @@ This repository holds documentation for pretty much everything. It also has temp
 
 - **[readme.md](readme.md)**: this document.
 
+- **guides**: guides for different tools and technologies.
+  - **[vm.md](vm.md)**: guide on how to use Virtual Machines. From their instalation, to file synching and access through `ssh`.
+
 - **tool_docs**: documentation for different tools.
   - **[nmap.md](tool_docs/nmap.md)**: nmap documentation. Used to find services, and explore networks.
   - **[ffuf.md](tool_docs/ffuf.md)**: ffuf documentation. Used to find information on many different things, such as endpoints, files and find possible variables that URLs take.
