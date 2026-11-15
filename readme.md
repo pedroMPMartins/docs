@@ -1,6 +1,6 @@
 # Docs
 
-This repository holds documentation for pretty much everything.
+This repository holds documentation for pretty much everything. It also has templates that may be useful for projects.
 
 ---
 
@@ -22,3 +22,6 @@ This repository holds documentation for pretty much everything.
   - **[curl.md](tool_docs/curl.md)**: curl documentation. Used to perform manual HTTP requests, handle cookies, custom headers, and test payloads.
   - **[snmp.md](tool_docs/snmp.md)**: snmpwalk and snmpget documentation. Used to query and walk SNMP MIB trees and debug UDP network responses.
   - **[flask-unsign.md](tool_docs/flask-unsign.md)**: flask-unsign documentation. Used to inspect, crack, and forge client-side Flask session cookies.
+
+- **templates**: templates that may be used for a variety of purposes.
+  - **[test_runners.md](test_runners.md)**: a specification file about test runners. It contains guidelines for a good implementation as well as a descriptive example.
