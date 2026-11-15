@@ -94,3 +94,11 @@ You can also do this in reverse. If you want to pull files from your VM into a `
 ```bash
 rsync -avz kali-vm:~/Desktop/<path>/ ./results/
 ```
+
+
+## Managing VMs with the CLI
+
+While `virt-manager` is great for initial setup and visual configuration, you don't have to open the GUI every time you want to turn on, shut down, or manage your virtual machines. You can control everything from your terminal using `virsh`.
+
+For a specialized guide on managing VMs and working with snapshots via the CLI, check the [virsh documentation](../tool_docs/virsh.md).
+
