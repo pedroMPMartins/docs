@@ -1,3 +1,24 @@
 # Docs
 
 This repository holds documentation for pretty much everything.
+
+---
+
+## Table of Contents
+
+- [Repository Structure](#repository-structure)
+
+
+---
+
+## Repository Structure
+
+- **[readme.md](readme.md)**: this document.
+
+- **tool_docs**: documentation for different tools.
+  - **[nmap.md](tool_docs/nmap.md)**: nmap documentation. Used to find services, and explore networks.
+  - **[ffuf.md](tool_docs/ffuf.md)**: ffuf documentation. Used to find information on many different things, such as endpoints, files and find possible variables that URLs take.
+  - **[git-dumper.md](tool_docs/git-dumper.md)**: git-dumper documentation. Used to dump and reconstruct exposed Git repositories from HTTP servers.
+  - **[curl.md](tool_docs/curl.md)**: curl documentation. Used to perform manual HTTP requests, handle cookies, custom headers, and test payloads.
+  - **[snmp.md](tool_docs/snmp.md)**: snmpwalk and snmpget documentation. Used to query and walk SNMP MIB trees and debug UDP network responses.
+  - **[flask-unsign.md](tool_docs/flask-unsign.md)**: flask-unsign documentation. Used to inspect, crack, and forge client-side Flask session cookies.
