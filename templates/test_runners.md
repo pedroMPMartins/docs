@@ -28,6 +28,7 @@ With that said, it is important to keep the some guidelines in mind.
 ### 4. Human-Readable Output
 * All output must be formatted with standardized, color-coded status prefixes: `[INFO]`, `[SUCCESS]`, `[WARNING]`, `[ERROR]`.
 * Section banners clearly delineate individual test phases.
+* The tests should show the output, so that catching errors, unexpected behavior and that kind of thing can be better seen. Additionally, it allows the humans supervising it to understand if the tests are just slow or stuck.
 
 
 
