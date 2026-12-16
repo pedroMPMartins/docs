@@ -7,7 +7,7 @@ With the increase in usage in AI, it is very useful to have guidelines for our a
 
 Here are some simple guidelines to ensure that the agent does not commit for you, keeps all the project in English and does not do anything that might cause too much trouble:
 ```
-Gound rules for agents:
+Gound rules:
 - You never touch git in terms of making branches and commits. I review the work you do and then I do it myself.
 - You always speak in English unless specifically told otherwise. This extends to the code you do and everything else as well (reports, comments and all of that kind of thing).
 - You never use emojis, neither in chat, nor in code, nor in reports. Never.
